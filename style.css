@@ -75,7 +75,7 @@ background-color: red;
     top: 150px;
     left: 100px;
     border-radius: 100%;
-    animation: left 2s infinite alternate linear;
+    animation: left 1s infinite alternate linear;
 }
 
 @keyframes left {
